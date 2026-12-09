@@ -1,0 +1,9 @@
+{
+  "name": "SUTO S435 Configuration Manager",
+  "short_name": "SUTO S435",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f7f6",
+  "theme_color": "#168a55",
+  "icons": []
+}
