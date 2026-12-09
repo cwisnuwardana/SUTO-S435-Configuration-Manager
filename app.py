@@ -129,7 +129,7 @@ def initialize_admin():
     with SessionLocal() as db:
         if db.scalar(select(User.id).limit(1)) is None:
             username = get_setting("ADMIN_USERNAME", "admin")
-            password = get_setting("ADMIN_PASSWORD", "ChangeThis-Immediately-123")
+            password = get_setting("ADMIN_PASSWORD", "12345678")
             db.add(User(username=username, password_hash=hash_password(password), role="admin"))
             db.commit()
 
