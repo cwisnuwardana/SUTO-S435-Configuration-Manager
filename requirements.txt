@@ -1,1 +1,4 @@
-streamlit>=1.40,<2\nSQLAlchemy>=2.0,<3\nopenpyxl>=3.1,<4\npsycopg[binary]>=3.2,<4\n
+streamlit>=1.40,<2
+SQLAlchemy>=2.0,<3
+openpyxl>=3.1,<4
+psycopg[binary]>=3.2,<4
